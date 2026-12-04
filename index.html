@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bound Bricks — Coloring Books Built Brick by Brick</title>
 <meta name="description" content="Bound Bricks coloring books: fifty original scenes in every book, every one visibly built from bricks. Junior, Everyone and Advanced levels across 48 themed chapters.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='22' width='56' height='34' rx='5' fill='%23C8372D'/%3E%3Crect x='12' y='12' width='10' height='12' rx='3' fill='%23C8372D'/%3E%3Crect x='27' y='12' width='10' height='12' rx='3' fill='%23C8372D'/%3E%3Crect x='42' y='12' width='10' height='12' rx='3' fill='%23C8372D'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet"><style>
+<link rel="icon" type="image/png" href="assets/bound-bricks-mark.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet"><style>
 :root{
   --paper:#FFFDF7; --ink:#20242E; --muted:#5B6270; --line:#E8E2D4;
   --red:#C8372D; --yellow:#F5B921; --blue:#2E6FB7; --green:#3E8E4F;
@@ -21,6 +21,12 @@ header.site{border-bottom:1px solid var(--line);background:var(--paper);
   position:sticky;top:0;z-index:50}
 .nav{display:flex;align-items:center;gap:26px;padding:14px 0;flex-wrap:wrap}
 .nav .brand{font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none;letter-spacing:.2px}
+.nav .brand img{height:48px;width:auto;display:block}
+.form-grid{display:grid;gap:14px;max-width:560px}
+.form-grid label{font-weight:700;font-size:.95rem;display:grid;gap:6px}
+.form-grid input,.form-grid select,.form-grid textarea{font:inherit;padding:11px 13px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.post{border-bottom:1px solid var(--line);padding:26px 0}
+.post .date{color:var(--muted);font-size:.9rem;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
 .nav nav{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
 .nav nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem}
 .nav nav a:hover{color:var(--red)}
@@ -102,7 +108,7 @@ footer.site a{color:var(--ink)}
 .studs i{width:22px;height:22px;border-radius:50%;display:block}
 </style></head><body>
 <header class="site"><div class="wrap nav">
-<a class="brand" href="index.html">Bound&nbsp;Bricks</a>
+<a class="brand" href="index.html"><img src="assets/bound-bricks-logo.png" alt="Bound Bricks"></a>
 <nav><a href="index.html">Home</a><a href="books.html">The Books</a><a href="index.html#levels">Levels</a><a href="index.html#faq">Questions</a></nav>
 </div></header>
 
@@ -172,7 +178,7 @@ footer.site a{color:var(--ink)}
 
 <section id="faq" class="faq">
   <h2>Questions</h2>
-  <details><summary>When can I buy them?</summary><p>The library is rolling out on Amazon now, volume by volume through the launch. To hear when your favorite theme lands — or to ask about a book directly — write to <a href="mailto:hello@yourcitypress.com">hello@yourcitypress.com</a>.</p></details>
+  <details><summary>When can I buy them?</summary><p>The Bound Bricks store opens here at boundbricks.com shortly — every book $9.99, printed to order and shipped to you. Titles are also rolling out on Amazon as they post. To hear the moment the store opens, join the list at <a href="https://yourcitypress.com/contact.html#list">yourcitypress.com</a>.</p></details>
   <details><summary>Is this an official LEGO® book?</summary><p>No. Bound Bricks is an independent series published by Your City Press, made for brick fans. Every brick shown is a generic brick, and the books are not affiliated with or endorsed by any toy company.</p></details>
   <details><summary>Which level should I pick?</summary><p>Junior for ages 3–6 and first-time colorers; Everyone for relaxed coloring at any age; Advanced for experienced colorers who love fine detail. When in doubt, Everyone is the comfortable middle.</p></details>
   <details><summary>What can I color with?</summary><p>Colored pencils, pens and markers all work. Every book includes a color test page — and with juicy markers, slipping a protective sheet behind the page you're working on is always a good habit.</p></details>
